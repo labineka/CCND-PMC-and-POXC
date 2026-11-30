@@ -284,7 +284,7 @@ meta$ugC.L <- NA
 meta$ugC.L = (meta$ppm.corr*12*1)/(.082058*298.15)
 #calculate in ug CO2-C per L using PV=nRT
 
-meta$ugC.g.day = (meta$ugC.L*.932)/meta$soilmass/as.numeric(meta$days)
+meta$ugC.g.day = (meta$ugC.L*.932)/meta$soil.mass/as.numeric(meta$days)
 meta$ugC.g.day = ((meta$ugC.L*.932))/ meta$soil.mass
 #calculate in ug CO2-C per g soil,
 #which = mg C/kg soil
