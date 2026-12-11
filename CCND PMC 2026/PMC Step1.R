@@ -302,7 +302,7 @@ getwd()
 dir() #what files are in my wd?
 # tst=read.table(file.choose())#lets you pull files from folders
 
-meta = read.csv("CCND25_run4.csv", header=TRUE)
+meta = read.csv("Run4.csv", header=TRUE)
 #sample data and approx times, sep="," for csv
 
 str(meta)
@@ -387,7 +387,7 @@ meta$ugC.g.day = ((meta$ugC.L*.932))/ meta$soil.mass
 
 head(meta)
 
-write.csv(meta, "CCND PMC 2025 rd4 calcs full.csv",
+write.csv(meta, "CCND PMC 2026 rd4 calcs full.csv",
           row.names = FALSE)
 
 
@@ -398,7 +398,7 @@ getwd()
 dir() #what files are in my wd?
 # tst=read.table(file.choose())#lets you pull files from folders
 
-meta = read.csv("CCND25_run5.csv", header=TRUE)
+meta = read.csv("Run5.csv", header=TRUE)
 #sample data and approx times, sep="," for csv
 
 str(meta)
@@ -472,7 +472,7 @@ meta$days = as.numeric(meta$days)
 meta$ugC.L = (meta$ppm.corr*12*1)/(.082058*298.15)
 #calculate in ug CO2-C per L using PV=nRT
 
-meta$ugC.g.day = (meta$ugC.L*.932)/meta$soilmass/meta$days
+meta$ugC.g.day = (meta$ugC.L*.932)/meta$soil.mass/meta$days
 
 (meta$ugC.L*.932)/meta$soilmass/meta$days
 (meta$ugC.L*.932)/meta$soilmass
@@ -485,7 +485,7 @@ meta$ugC.g.day = ((meta$ugC.L*.932))/ meta$soil.mass
 #.932 = L in jar
 head(meta)
 
-write.csv(meta, "CCND PMC 2025 rd5 calcs full.csv",
+write.csv(meta, "CCND PMC 2026 rd5 calcs full.csv",
           row.names = FALSE)
 
 
@@ -498,7 +498,7 @@ getwd()
 dir() #what files are in my wd?
 # tst=read.table(file.choose())#lets you pull files from folders
 
-meta = read.csv("CCND25_run6.csv", header=TRUE)
+meta = read.csv("Run6.csv", header=TRUE)
 #sample data and approx times, sep="," for csv
 
 str(meta)
@@ -578,7 +578,7 @@ meta$ugC.g.day = ((meta$ugC.L*.932))/ meta$soil.mass
 #.932 = L in jar
 head(meta)
 
-write.csv(meta, "CCND PMC 2025 rd6 calcs full.csv",
+write.csv(meta, "CCND PMC 2026 rd6 calcs full.csv",
           row.names = FALSE)
 
 #Run7
