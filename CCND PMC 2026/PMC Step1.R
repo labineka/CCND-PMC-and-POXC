@@ -587,7 +587,7 @@ getwd()
 dir() #what files are in my wd?
 # tst=read.table(file.choose())#lets you pull files from folders
 
-meta = read.csv("CCND25_run7.csv", header=TRUE)
+meta = read.csv("Run7.csv", header=TRUE)
 #sample data and approx times, sep="," for csv
 
 str(meta)
@@ -667,5 +667,6 @@ meta$ugC.g.day = ((meta$ugC.L*.932))/ meta$soil.mass
 #.932 = L in jar
 head(meta)
 
-write.csv(meta, "CCND PMC 2025 rd7 calcs full.csv",
+write.csv(meta, "CCND PMC 2026 rd7 calcs full.csv",
           row.names = FALSE)
+

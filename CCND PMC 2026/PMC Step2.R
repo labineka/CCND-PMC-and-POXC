@@ -24,14 +24,14 @@ head(mergeAll)
 mergeClean=select(mergeAll,plot,depth.cm,sample.id,Cup.Label,ugC.g.day)
 
 
-write.csv(mergeClean, "PMC_CCND_all_calcs_11Dec26.csv",
+write.csv(mergeClean, "PMC_CCND_all_calcs_16Dec26.csv",
           row.names = FALSE)
 
 
 #### Adapting Hava's PMC variablity, and coefficient of variation (CV)
 
 #read in cleaned data from main directory 
-all.data<-read.csv("PMC_CCND_all_calcs_11Dec26.csv", stringsAsFactors = FALSE) 
+all.data<-read.csv("PMC_CCND_all_calcs_16Dec26.csv", stringsAsFactors = FALSE) 
 
 num <- all.data$number 
 
@@ -63,7 +63,7 @@ pmc.var <- full_join(sample.id, mean.cv, by = "sample.id")
 #keep only samples that have CV > 0. 
 pmc.var <- subset(pmc.var, sample.cv > 0) 
 
-write.csv(pmc.var, "PMC_CCND_all_calcs_CV_12Dec26.csv")
+write.csv(pmc.var, "PMC_CCND_all_calcs_CV_16Dec26.csv")
 
 ##now look at the document for sampels that need to be looked into further. 
 ###example
